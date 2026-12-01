@@ -521,6 +521,8 @@ class SO3 : public SO3Base<SO3<Scalar_, Options>> {
   /// Copy constructor
   ///
   SOPHUS_FUNC SO3(SO3 const& other) = default;
+  SOPHUS_FUNC SO3(SO3&& other) = default;
+  SOPHUS_FUNC SO3& operator=(SO3&& other) = default;
 
   /// Copy-like constructor from OtherDerived.
   ///
